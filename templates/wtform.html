@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+</head>
+<body>
+<form action="/info" method="post">
+    {{form.hidden_tag() }}
+
+    {{form.name.label}}
+    {{form.name()}}
+    {{form.submit()}}
+</form>
+</body>
+</html>
